@@ -1,0 +1,44 @@
+# Slack app manifest for Noah Bot (Socket Mode, local development).
+# Paste at https://api.slack.com/apps → Create New App → From an app manifest → YAML.
+# Matches bot/app.py and the README's "Create the Slack app" section.
+display_information:
+  name: Noah Bot
+  description: AI approximation of Noah, not Noah himself. Feedback in Noah's style for The Silo Fund.
+  long_description: >-
+    Noah Bot is an AI approximation of Noah, president of The Silo Fund. It is not Noah
+    himself, and its answers are not Noah's actual views. Ask it for feedback on pitches,
+    decks, memos and investment ideas in #noah-bot, by @mentioning it in other channels,
+    or in a DM. It always replies in a thread. Use the buttons under each answer to say
+    whether it sounded like Noah; that feedback goes into a weekly review with him.
+  background_color: "#1f3a5f"
+features:
+  app_home:
+    home_tab_enabled: false
+    messages_tab_enabled: true
+    messages_tab_read_only_enabled: false
+  bot_user:
+    display_name: Noah Bot (AI)
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - app_mentions:read
+      - chat:write
+      - channels:history
+      - groups:history
+      - im:history
+      - files:read
+      - reactions:write
+      - users:read
+settings:
+  event_subscriptions:
+    bot_events:
+      - app_mention
+      - message.channels
+      - message.groups
+      - message.im
+  interactivity:
+    is_enabled: true
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false

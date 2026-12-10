@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# Noah's source material: private, never commit
+knowledge/raw/
+
+# eval outputs contain real feedback and the blind key
+evals/out/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# R session leftovers
+.Rhistory

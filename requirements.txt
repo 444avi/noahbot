@@ -1,0 +1,14 @@
+openai>=1.50
+transformers>=4.45  # tokenizer only, for token budgets
+slack_bolt>=1.31,<2
+slack_sdk>=3.50,<4
+psycopg[binary]>=3.3,<4
+psycopg_pool>=3.3,<4
+pgvector>=0.5,<1
+numpy>=2.0
+pypdf>=7.0
+httpx>=0.28
+python-dotenv>=1.0
+
+# dev
+pytest>=9.0
